@@ -107,6 +107,7 @@
 - [Braintree SDK](https://developer.paypal.com/braintree/docs) – SDKs for integrating card and PayPal payments.
 - [Mollie API](https://docs.mollie.com/) – Simple APIs for European payment methods.
 - [IsoFluent](https://isofluent.com) – Visual debugger for ISO 8583 and EMV protocols, supporting message inspection and transaction simulation.
+- [IMBA Wallet Agent API](https://api-docs.imbawallet.com/agent) – Ed25519-signed prepaid payment API (OpenAPI 3.0.3) and hosted MCP servers for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards.
 
 ## Compliance & Security
 
