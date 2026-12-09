@@ -82,6 +82,7 @@
 - [Recurly](https://recurly.com/) – Subscription billing platform for SaaS businesses.
 - [Zuora](https://www.zuora.com/) – Enterprise subscription and billing management.
 - [FreshBooks](https://www.freshbooks.com/) – Invoicing and payments for small businesses.
+- [OpenLup](https://github.com/openlup/openlup) – The open-source AI commerce engine with subscriptions built in: checkout, renewals, dunning, payment recovery and customer self-service.
 
 ## Fraud, Risk & Disputes
 
