@@ -90,6 +90,7 @@
 - [Riskified](https://www.riskified.com/) – Chargeback protection and fraud prevention.
 - [Feedzai](https://feedzai.com/) – AI-powered fraud detection for financial institutions.
 - [Forter](https://www.forter.com/) – Fraud prevention and identity protection for e-commerce.
+- [secuveri](https://secuveri.com/) – Identity and age verification API from Switzerland: ID and NFC chip checks, liveness, face match and sanctions/PEP screening.
 
 ## Embedded & Marketplace Payments
 
