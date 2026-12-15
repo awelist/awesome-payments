@@ -74,6 +74,7 @@
 - [OFX](https://www.ofx.com/) – International money transfer and FX services.
 - [Currencycloud](https://www.currencycloud.com/) – APIs for cross-border payments and FX.
 - [Airwallex](https://www.airwallex.com/) – Global payments and FX platform for businesses.
+- [CinchDollars Payout Fee Comparator](https://www.cinchdollars.com/paypal-payoneer-stripe-fee-calculator) – Free browser calculator comparing PayPal, Payoneer, and Stripe processing fees, FX conversion markups, and net payout amounts (including net-to-gross reverse mode) with no login.
 
 ## Billing, Subscriptions & Invoicing
 
