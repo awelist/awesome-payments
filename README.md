@@ -82,6 +82,7 @@
 - [Recurly](https://recurly.com/) – Subscription billing platform for SaaS businesses.
 - [Zuora](https://www.zuora.com/) – Enterprise subscription and billing management.
 - [FreshBooks](https://www.freshbooks.com/) – Invoicing and payments for small businesses.
+- [CipherHouse USDC Income Statement](https://usdc.ratingplay.cc/) – Read-only web tool that turns public Base mainnet USDC Transfer logs into a monthly income summary with transaction hashes and a verification link.
 
 ## Fraud, Risk & Disputes
 
