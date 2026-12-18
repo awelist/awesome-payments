@@ -42,6 +42,7 @@
 - [Checkout.com](https://www.checkout.com/) – Cloud-native global payment processing platform.
 - [Braintree](https://www.braintreepayments.com/) – Payment gateway for web and mobile applications.
 - [Worldpay](https://www.worldpay.com/) – Global payment processing and acquiring services.
+- [Heleket Invoice Archive](https://turnazeynep081.github.io/heleket-invoice-archive-docs/) – Legacy gateway for USDT TRC-20 invoice links without KYC or an account, payable from any wallet.
 
 ## Cards & Card Networks
 
