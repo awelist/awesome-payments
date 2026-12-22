@@ -108,6 +108,7 @@
 - [Braintree SDK](https://developer.paypal.com/braintree/docs) – SDKs for integrating card and PayPal payments.
 - [Mollie API](https://docs.mollie.com/) – Simple APIs for European payment methods.
 - [IsoFluent](https://isofluent.com) – Visual debugger for ISO 8583 and EMV protocols, supporting message inspection and transaction simulation.
+- [FeeFlow](https://feeflowcalculator.com/) — Client-side payment gateway fee calculator, reverse invoice gross-up tool, and local Stripe CSV statement auditor backed by a CC BY 4.0 global fee benchmark dataset and Python CLI.
 
 ## Compliance & Security
 
