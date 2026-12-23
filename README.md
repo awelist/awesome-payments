@@ -42,6 +42,7 @@
 - [Checkout.com](https://www.checkout.com/) – Cloud-native global payment processing platform.
 - [Braintree](https://www.braintreepayments.com/) – Payment gateway for web and mobile applications.
 - [Worldpay](https://www.worldpay.com/) – Global payment processing and acquiring services.
+- [SwapRoute Pay](https://botshelfvampire.com/swaproute-pay/?lang=en) – Non-custodial crypto payment links, QR codes and website payment buttons; the payer signs in their own wallet, with no account or KYC and a 0.25% fee.
 
 ## Cards & Card Networks
 
