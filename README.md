@@ -42,6 +42,7 @@
 - [Checkout.com](https://www.checkout.com/) – Cloud-native global payment processing platform.
 - [Braintree](https://www.braintreepayments.com/) – Payment gateway for web and mobile applications.
 - [Worldpay](https://www.worldpay.com/) – Global payment processing and acquiring services.
+- [SwapRoute Pay](https://botshelfvampire.github.io/pay/) - Payment link, QR code and website payment button generator for USDC and USDT on seven EVM chains, with no account and a 0.25% fee sent directly from the payer wallet to the recipient.
 
 ## Cards & Card Networks
 
