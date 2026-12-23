@@ -83,6 +83,7 @@
 - [Zuora](https://www.zuora.com/) – Enterprise subscription and billing management.
 - [FreshBooks](https://www.freshbooks.com/) – Invoicing and payments for small businesses.
 - [OpenLup](https://github.com/openlup/openlup) – The open-source AI commerce engine with subscriptions built in: checkout, renewals, dunning, payment recovery and customer self-service.
+- [Plandalf](https://plandalf.com/) – Checkout pages, order bumps, upsells and subscriptions that sellers add to their own site, paid into their own Stripe account.
 
 ## Fraud, Risk & Disputes
 
