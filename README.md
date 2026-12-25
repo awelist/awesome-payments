@@ -83,6 +83,7 @@
 - [Zuora](https://www.zuora.com/) – Enterprise subscription and billing management.
 - [FreshBooks](https://www.freshbooks.com/) – Invoicing and payments for small businesses.
 - [OpenLup](https://github.com/openlup/openlup) – The open-source AI commerce engine with subscriptions built in: checkout, renewals, dunning, payment recovery and customer self-service.
+- [Stripe Fee Calculator](https://stripe-fee-calculator-six.vercel.app/) – Free, no-signup calculator for Stripe's per-charge fees (domestic, international and currency-conversion rates) and the reverse calculation for what to charge to net an exact amount.
 
 ## Fraud, Risk & Disputes
 
