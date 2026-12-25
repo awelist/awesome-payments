@@ -98,6 +98,7 @@
 - [Adyen for Platforms](https://www.adyen.com/platforms) – End-to-end marketplace payment solution.
 - [Mangopay](https://www.mangopay.com/) – Payment infrastructure for marketplaces.
 - [PayPal Commerce Platform](https://www.paypal.com/business/platform) – Marketplace and platform payments.
+- [eBay Fee Calculator](https://ebay-fee-calculator-xi.vercel.app/) – Free calculator for marketplace sellers: eBay final value fees by category (13.6% + $0.40 in most categories) and net payout per sale, no sign-up.
 - [Square for Platforms](https://squareup.com/platforms) – Embedded payments for platforms and SaaS products.
 
 ## Payment APIs & Developer Tools
