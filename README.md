@@ -83,6 +83,7 @@
 - [Zuora](https://www.zuora.com/) – Enterprise subscription and billing management.
 - [FreshBooks](https://www.freshbooks.com/) – Invoicing and payments for small businesses.
 - [OpenLup](https://github.com/openlup/openlup) – The open-source AI commerce engine with subscriptions built in: checkout, renewals, dunning, payment recovery and customer self-service.
+- [Wasooli.Online](https://wasooli.online/) – Recurring billing and fee collection for gyms, housing societies and schools in Pakistan, with WhatsApp bills and 1LINK 1Bill and Raast payments.
 
 ## Fraud, Risk & Disputes
 
