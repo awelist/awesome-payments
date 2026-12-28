@@ -1,41 +1,137 @@
-doc "Awesome Name" {
+doc "Awesome Payments" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | > A curated list of platforms, APIs, tools, standards, and learning resources for **payments**, covering online payments, cards, wallets, transfers, fraud prevention, and payment infrastructure.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Foundations & Standards" {
+    | - [ISO 20022](https://www.iso20022.org/) – Global standard for financial messaging and payment data.
+    | - [SWIFT](https://www.swift.com/) – Secure messaging network used for international payments.
+    | - [PCI DSS](https://www.pcisecuritystandards.org/) – Security standard for handling cardholder data.
+    | - [EMV](https://www.emvco.com/) – Global standard for chip-based payment cards.
+    | - [SEPA](https://www.ecb.europa.eu/paym/integration/retail/sepa/html/index.en.html) – European framework for euro-denominated bank transfers.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+  section "Payment Processors & Gateways" {
+    | - [Stripe](https://stripe.com/) – Payment processing platform for online and subscription businesses.
+    | - [Adyen](https://www.adyen.com/) – Global payment platform for enterprises and marketplaces.
+    | - [PayPal](https://www.paypal.com/) – Online payments and digital wallet platform.
+    | - [Checkout.com](https://www.checkout.com/) – Cloud-native global payment processing platform.
+    | - [Braintree](https://www.braintreepayments.com/) – Payment gateway for web and mobile applications.
+    | - [Worldpay](https://www.worldpay.com/) – Global payment processing and acquiring services.
+  }
+
+  section "Cards & Card Networks" {
+    | - [Visa](https://www.visa.com/) – Global card network enabling electronic payments.
+    | - [Mastercard](https://www.mastercard.com/) – Worldwide payments and card network.
+    | - [American Express](https://www.americanexpress.com/) – Card network and issuing bank.
+    | - [Discover](https://www.discover.com/) – Payments network and card issuer.
+    | - [UnionPay](https://www.unionpayintl.com/) – International card network based in China.
+  }
+
+  section "Digital Wallets" {
+    | - [Apple Pay](https://www.apple.com/apple-pay/) – Mobile wallet for contactless and online payments.
+    | - [Google Pay](https://pay.google.com/) – Digital wallet and online payment platform.
+    | - [PayPal Wallet](https://www.paypal.com/) – Digital wallet for online and peer-to-peer payments.
+    | - [Samsung Pay](https://www.samsung.com/pay/) – Mobile payment and digital wallet service.
+    | - [Alipay](https://www.alipay.com/) – Digital wallet and payment platform widely used in Asia.
+  }
+
+  section "Bank Transfers & ACH" {
+    | - [ACH Network](https://www.nacha.org/) – U.S. electronic funds transfer system.
+    | - [SEPA Credit Transfer](https://www.europeanpaymentscouncil.eu/) – Standardized euro bank transfers.
+    | - [Faster Payments](https://www.fasterpayments.org.uk/) – Near real-time payments in the UK.
+    | - [Interac](https://www.interac.ca/) – Canadian interbank transfer and debit network.
+    | - [Zelle](https://www.zellepay.com/) – Peer-to-peer bank transfer network in the U.S.
+  }
+
+  section "Cross-Border & FX" {
+    | - [Wise](https://wise.com/) – International money transfers with transparent exchange rates.
+    | - [Payoneer](https://www.payoneer.com/) – Cross-border payments for freelancers and marketplaces.
+    | - [OFX](https://www.ofx.com/) – International money transfer and FX services.
+    | - [Currencycloud](https://www.currencycloud.com/) – APIs for cross-border payments and FX.
+    | - [Airwallex](https://www.airwallex.com/) – Global payments and FX platform for businesses.
+  }
+
+  section "Billing, Subscriptions & Invoicing" {
+    | - [Stripe Billing](https://stripe.com/billing) – Subscription management and recurring billing platform.
+    | - [Chargebee](https://www.chargebee.com/) – Subscription billing and revenue management.
+    | - [Recurly](https://recurly.com/) – Subscription billing platform for SaaS businesses.
+    | - [Zuora](https://www.zuora.com/) – Enterprise subscription and billing management.
+    | - [FreshBooks](https://www.freshbooks.com/) – Invoicing and payments for small businesses.
+    | - [OpenLup](https://github.com/openlup/openlup) – The open-source AI commerce engine with subscriptions built in: checkout, renewals, dunning, payment recovery and customer self-service.
+  }
+
+  section "Fraud, Risk & Disputes" {
+    | - [Stripe Radar](https://stripe.com/radar) – Machine-learning-based fraud prevention for payments.
+    | - [Sift](https://sift.com/) – Fraud detection and risk management platform.
+    | - [Riskified](https://www.riskified.com/) – Chargeback protection and fraud prevention.
+    | - [Feedzai](https://feedzai.com/) – AI-powered fraud detection for financial institutions.
+    | - [Forter](https://www.forter.com/) – Fraud prevention and identity protection for e-commerce.
+  }
+
+  section "Embedded & Marketplace Payments" {
+    | - [Stripe Connect](https://stripe.com/connect) – Payments infrastructure for marketplaces and platforms.
+    | - [Adyen for Platforms](https://www.adyen.com/platforms) – End-to-end marketplace payment solution.
+    | - [Mangopay](https://www.mangopay.com/) – Payment infrastructure for marketplaces.
+    | - [PayPal Commerce Platform](https://www.paypal.com/business/platform) – Marketplace and platform payments.
+    | - [Square for Platforms](https://squareup.com/platforms) – Embedded payments for platforms and SaaS products.
+  }
+
+  section "Payment APIs & Developer Tools" {
+    | - [Stripe API](https://stripe.com/docs/api) – APIs for payments, billing, and financial workflows.
+    | - [PayPal Developer](https://developer.paypal.com/) – APIs for PayPal payments and wallets.
+    | - [Adyen API](https://docs.adyen.com/) – APIs for global payment processing.
+    | - [Braintree SDK](https://developer.paypal.com/braintree/docs) – SDKs for integrating card and PayPal payments.
+    | - [Mollie API](https://docs.mollie.com/) – Simple APIs for European payment methods.
+    | - [IsoFluent](https://isofluent.com) – Visual debugger for ISO 8583 and EMV protocols, supporting message inspection and transaction simulation.
+  }
+
+  section "Compliance & Security" {
+    | - [PCI DSS](https://www.pcisecuritystandards.org/) – Mandatory security standards for card payments.
+    | - [PSD2](https://www.ecb.europa.eu/paym/integration/retail/psd2/html/index.en.html) – EU regulation governing electronic payments.
+    | - [Strong Customer Authentication (SCA)](https://www.eba.europa.eu/regulation-and-policy/payment-services-and-electronic-money/strong-customer-authentication-and-common-and-secure-open-standards-of-communication) – Authentication requirements under PSD2.
+    | - [Tokenization](https://www.visa.com/run-your-business/small-business-tools/payment-technology/tokenization.html) – Replacing sensitive payment data with tokens.
+    | - [3D Secure](https://www.emvco.com/emv-technologies/3d-secure/) – Additional authentication layer for card-not-present transactions.
+  }
+
+  section "Learning Resources" {
+    section "Tutorials" {
+      | - [Stripe Payments 101](https://stripe.com/resources/more/payments-101) – Introduction to how online payments work.
+      | - [Visa Payment Basics](https://www.visa.com/run-your-business/small-business-tools/payment-technology.html) – Overview of card payment flows.
+      | - [PayPal Developer Guides](https://developer.paypal.com/docs/) – Guides for integrating PayPal payments.
+    }
+
+    section "Guides" {
+      | - [How Card Payments Work](https://www.investopedia.com/terms/c/card-not-present-transaction.asp) – End-to-end explanation of card payment processing.
+      | - [Global Payments Landscape](https://www.mckinsey.com/industries/financial-services/our-insights/global-payments-map) – Overview of global payment systems.
+      | - [Embedded Payments Guide](https://stripe.com/guides/embedded-payments) – Building payments into platforms and products.
+      | - [How to test refunds and partial captures before release](https://proofskiff.com/test-refunds-partial-captures-before-release/) — Four test-mode scenarios for checking refunds, partial captures, discount allocation, and retry behavior against order and processor records.
+    }
+
+    section "Courses" {
+      | - *Payments Fundamentals* – Core concepts behind modern payment systems.
+      | - *Payments for Developers* – APIs, security, and integrations.
+      | - *Global Payments & FX* – Cross-border payment infrastructure and regulation.
     }
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [Awesome FinTech](https://github.com/brandonhimpfen/awesome-fintech)
+    | - [Awesome Finance](https://github.com/brandonhimpfen/awesome-finance)
+    | - [Awesome APIs](https://github.com/brandonhimpfen/awesome-apis)
+    | - [Awesome SaaS](https://github.com/brandonhimpfen/awesome-saas)
+    | - [Awesome Blockchain](https://github.com/brandonhimpfen/awesome-blockchain)
   }
 
   section "Contribute" {
@@ -45,17 +141,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
