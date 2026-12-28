@@ -108,6 +108,7 @@
 - [Braintree SDK](https://developer.paypal.com/braintree/docs) – SDKs for integrating card and PayPal payments.
 - [Mollie API](https://docs.mollie.com/) – Simple APIs for European payment methods.
 - [IsoFluent](https://isofluent.com) – Visual debugger for ISO 8583 and EMV protocols, supporting message inspection and transaction simulation.
+- [vela-pay-check](https://github.com/nhatminhdpl-sys/vela-pay-check) – Zero-dependency Node.js CLI to validate IBAN Mod-97 checksums, EMVCo QR CRC-16 payloads, and Webhook HMAC-SHA256 signatures offline.
 
 ## Compliance & Security
 
