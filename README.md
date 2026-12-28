@@ -83,6 +83,7 @@
 - [Zuora](https://www.zuora.com/) – Enterprise subscription and billing management.
 - [FreshBooks](https://www.freshbooks.com/) – Invoicing and payments for small businesses.
 - [OpenLup](https://github.com/openlup/openlup) – The open-source AI commerce engine with subscriptions built in: checkout, renewals, dunning, payment recovery and customer self-service.
+- [UK Subscription Notice Dates](https://traqxsoftware.com/subscription-notices) – Free calculator for when a business must send UK consumers subscription reminder and cooling-off notices, for contracts taken out on or after 1 January 2027, by the maker of a paid tool on the same page.
 
 ## Fraud, Risk & Disputes
 
