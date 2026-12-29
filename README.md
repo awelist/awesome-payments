@@ -1,30 +1,31 @@
-# Awesome Payments [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Payments
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Foundations & Standards](#foundations-standards)
+- [Payment Processors & Gateways](#payment-processors-gateways)
+- [Cards & Card Networks](#cards-card-networks)
+- [Digital Wallets](#digital-wallets)
+- [Bank Transfers & ACH](#bank-transfers-ach)
+- [Cross-Border & FX](#cross-border-fx)
+- [Billing, Subscriptions & Invoicing](#billing-subscriptions-invoicing)
+- [Fraud, Risk & Disputes](#fraud-risk-disputes)
+- [Embedded & Marketplace Payments](#embedded-marketplace-payments)
+- [Payment APIs & Developer Tools](#payment-apis-developer-tools)
+- [Compliance & Security](#compliance-security)
+- [Learning Resources](#learning-resources)
+  - [Tutorials](#tutorials)
+  - [Guides](#guides)
+  - [Courses](#courses)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of platforms, APIs, tools, standards, and learning resources for **payments**, covering online payments, cards, wallets, transfers, fraud prevention, and payment infrastructure.
-
-## Contents
-
-- [Foundations & Standards](#foundations--standards)
-- [Payment Processors & Gateways](#payment-processors--gateways)
-- [Cards & Card Networks](#cards--card-networks)
-- [Digital Wallets](#digital-wallets)
-- [Bank Transfers & ACH](#bank-transfers--ach)
-- [Cross-Border & FX](#cross-border--fx)
-- [Billing, Subscriptions & Invoicing](#billing-subscriptions--invoicing)
-- [Fraud, Risk & Disputes](#fraud-risk--disputes)
-- [Embedded & Marketplace Payments](#embedded--marketplace-payments)
-- [Payment APIs & Developer Tools](#payment-apis--developer-tools)
-- [Compliance & Security](#compliance--security)
-- [Learning Resources](#learning-resources)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Foundations & Standards
 
@@ -120,17 +121,20 @@
 ## Learning Resources
 
 ### Tutorials
+
 - [Stripe Payments 101](https://stripe.com/resources/more/payments-101) – Introduction to how online payments work.
 - [Visa Payment Basics](https://www.visa.com/run-your-business/small-business-tools/payment-technology.html) – Overview of card payment flows.
 - [PayPal Developer Guides](https://developer.paypal.com/docs/) – Guides for integrating PayPal payments.
 
 ### Guides
+
 - [How Card Payments Work](https://www.investopedia.com/terms/c/card-not-present-transaction.asp) – End-to-end explanation of card payment processing.
 - [Global Payments Landscape](https://www.mckinsey.com/industries/financial-services/our-insights/global-payments-map) – Overview of global payment systems.
 - [Embedded Payments Guide](https://stripe.com/guides/embedded-payments) – Building payments into platforms and products.
 - [How to test refunds and partial captures before release](https://proofskiff.com/test-refunds-partial-captures-before-release/) — Four test-mode scenarios for checking refunds, partial captures, discount allocation, and retry behavior against order and processor records.
 
 ### Courses
+
 - *Payments Fundamentals* – Core concepts behind modern payment systems.
 - *Payments for Developers* – APIs, security, and integrations.
 - *Global Payments & FX* – Cross-border payment infrastructure and regulation.
@@ -151,4 +155,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
