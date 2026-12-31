@@ -92,6 +92,7 @@
 - [Riskified](https://www.riskified.com/) – Chargeback protection and fraud prevention.
 - [Feedzai](https://feedzai.com/) – AI-powered fraud detection for financial institutions.
 - [Forter](https://www.forter.com/) – Fraud prevention and identity protection for e-commerce.
+- [ChargebackDesk](https://thechargebackdesk.com) – Dispute management toolkit with a free response builder, card-network reason-code references, evidence checklists, payment-risk calculators, and Stripe dispute workflow integration.
 
 ## Embedded & Marketplace Payments
 
